@@ -1,2 +1,0 @@
-# blog
-ZhiyuShang's Blog
