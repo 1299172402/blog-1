@@ -12,6 +12,7 @@ tags:
 C:\Users\用户名\Documents\WeChat Files\Applet\wxd2bebfc67ee4a7eb\82
 
 {% asset_img image-20210901222317798.png Image %}
+<!-- ![](./get-wx-applet-code/image-20210901222317798.png) -->
 
 其中wxd2bebfc67ee4a7eb是小程序的wxid
 

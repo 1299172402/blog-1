@@ -3,13 +3,13 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: '羽上的小站'
+title: 青羽の博客
+subtitle: '任世间风华年少，不过探往一速即逝'
+description: '任世间风华年少'
 keywords:
-author: John Doe
-language: en
-timezone: ''
+author: ZhiyuShang
+language: zh-CN
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -41,9 +41,6 @@ external_link:
 filename_case: 0
 render_drafts: false
 post_asset_folder: true
-marked:
-  prependRoot: true
-  postAsset: true
 relative_link: false
 future: true
 highlight:
@@ -105,15 +102,4 @@ theme: butterfly
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
-  type: git
-  repo: https://github.com/1299172402/1299172402.github.io
-  branch: gh-pages
-
-# Security
-encrypt: # hexo-blog-encrypt
-  abstract: 有东西被加密了, 请输入密码查看。
-  tags:
-  - {name: game, password: games, message: 密码是 game }
-  message: 您好, 这里需要密码。
-  wrong_pass_message: 抱歉, 这个密码看着不太对, 请再试试。
-  wrong_hash_message: 抱歉, 这个文章不能被校验, 不过您还是能看看解密后的内容。
+  type: ''
